@@ -2,18 +2,83 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>ShadowEarthquake — Guatemala Seismic HUD</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="1-bit retro real-time earthquake monitor for Guatemala. Scans USGS every 15 minutes.">
+
+  <!-- Primary SEO -->
+  <title>ShadowEarthquake — Live Earthquakes in Guatemala Today (Sismos Hoy)</title>
+  <meta name="description" content="Real-time earthquake monitor for Guatemala: the latest quakes (sismos y temblores) by department, magnitude, depth and time in CST, updated automatically from USGS and EMSC data.">
+  <meta name="keywords" content="Guatemala earthquake, earthquake today, sismo Guatemala hoy, temblor Guatemala, sismos Guatemala, seismic activity, USGS, EMSC, INSIVUMEH">
+  <meta name="author" content="sparkbugx">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://sparkbugx.github.io/ShadowEarthquake/">
+  <link rel="sitemap" type="application/xml" href="https://sparkbugx.github.io/ShadowEarthquake/sitemap.xml">
+
+  <!-- Open Graph (Facebook, WhatsApp, LinkedIn, Discord) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ShadowEarthquake">
+  <meta property="og:title" content="ShadowEarthquake — Live Earthquakes in Guatemala">
+  <meta property="og:description" content="Latest earthquakes in Guatemala by department, magnitude and depth. Últimos sismos en Guatemala, actualizados automáticamente.">
+  <meta property="og:url" content="https://sparkbugx.github.io/ShadowEarthquake/">
+  <meta property="og:image" content="https://sparkbugx.github.io/ShadowEarthquake/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ShadowEarthquake 1-bit pixel-art seismic monitor for Guatemala">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_GT">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ShadowEarthquake — Live Earthquakes in Guatemala">
+  <meta name="twitter:description" content="Latest earthquakes in Guatemala by department, magnitude and depth. Últimos sismos en Guatemala.">
+  <meta name="twitter:image" content="https://sparkbugx.github.io/ShadowEarthquake/assets/og-image.png">
+  <meta name="twitter:image:alt" content="ShadowEarthquake 1-bit pixel-art seismic monitor for Guatemala">
+
+  <!-- App / browser -->
   <meta name="theme-color" content="#000000">
-  <link rel="icon" type="image/png" href="favicon.png">
+  <meta name="color-scheme" content="dark">
+  <meta name="application-name" content="ShadowEarthquake">
+  <meta name="apple-mobile-web-app-title" content="ShadowEarthquake">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="icon" type="image/png" sizes="256x256" href="favicon.png">
   <link rel="apple-touch-icon" href="favicon.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+
+  <!-- Structured data (Google rich results) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "ShadowEarthquake",
+    "alternateName": "ShadowEarthquake — Guatemala Seismic HUD",
+    "url": "https://sparkbugx.github.io/ShadowEarthquake/",
+    "description": "Real-time earthquake monitor for Guatemala showing the latest quakes by department, magnitude, depth and time, from USGS and EMSC data.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any (web browser)",
+    "inLanguage": ["en", "es"],
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "image": "https://sparkbugx.github.io/ShadowEarthquake/assets/og-image.png",
+    "spatialCoverage": { "@type": "Country", "name": "Guatemala" },
+    "author": { "@type": "Person", "name": "sparkbugx", "url": "https://github.com/sparkbugx" },
+    "sameAs": ["https://github.com/sparkbugx/ShadowEarthquake"]
+  }
+  </script>
 </head>
 <body>
-  <app-root></app-root>
+  <app-root>
+    <!-- Shown until Angular boots; also gives crawlers readable content. -->
+    <main>
+      <h1>ShadowEarthquake — Live Earthquakes in Guatemala</h1>
+      <p>Real-time seismic monitor for Guatemala. Shows the latest earthquakes (sismos y temblores) by department, magnitude, depth and local time (CST), updated automatically from the USGS and EMSC catalogues.</p>
+    </main>
+  </app-root>
+  <noscript>
+    <p>ShadowEarthquake needs JavaScript to show live data. The latest scan is available as JSON at
+      <a href="https://sparkbugx.github.io/ShadowEarthquake/assets/data/guatemala-seismic-state.json">guatemala-seismic-state.json</a>.</p>
+  </noscript>
 </body>
 </html>
