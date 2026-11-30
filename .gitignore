@@ -21,7 +21,7 @@ appsettings.*.local.json
 Thumbs.db
 .idea/
 
-shadowearthquake_claude_prompt.md
+*_prompt.md
 
 
 # Personal study notes (local only)
