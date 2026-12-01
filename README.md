@@ -484,3 +484,6 @@ Records a `ScanLog`, then upserts each event by `ExternalId`. Magnitude and dept
 **Data sources.** Quake data comes from the [USGS FDSN Event Web Service](https://earthquake.usgs.gov/fdsnws/event/1/), which is public and needs no key. [INSIVUMEH](https://insivumeh.gob.gt/), Guatemala's national seismological service, publishes bulletins but no stable machine-readable API. The data model, `sourceUrl` and the modal's source label already support INSIVUMEH links, so a second fetcher can be added to `check-guatemala-quakes.mjs` without schema changes.
 
 **Disclaimer.** ShadowEarthquake is an art/visualisation project, not an official early-warning system. For emergencies, follow [CONRED](https://conred.gob.gt/) and INSIVUMEH.
+
+
+Updates...
