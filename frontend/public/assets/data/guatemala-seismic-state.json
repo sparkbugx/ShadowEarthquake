@@ -1,11 +1,35 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-10T21:14:09.005Z",
-  "lastScanFormattedCST": "2026-12-10 15:14:09 CST",
+  "lastScanTimestampUtc": "2026-12-11T10:56:22.499Z",
+  "lastScanFormattedCST": "2026-12-11 04:56:22 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
+    {
+      "externalId": "emsc_20261211_0000028",
+      "magnitude": 3.4,
+      "place": "Offshore Guatemala",
+      "region": "SUCHITEPEQUEZ",
+      "depthKm": 61,
+      "latitude": 13.967,
+      "longitude": -91.449,
+      "occurredAtUtc": "2026-12-11T02:33:27.000Z",
+      "occurredAtGuatemala": "2026-12-10 20:33:27 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261211_0000028"
+    },
+    {
+      "externalId": "emsc_20261210_0000295",
+      "magnitude": 3.5,
+      "place": "Guatemala",
+      "region": "SUCHITEPEQUEZ",
+      "depthKm": 56,
+      "latitude": 14.076,
+      "longitude": -91.436,
+      "occurredAtUtc": "2026-12-10T21:59:37.000Z",
+      "occurredAtGuatemala": "2026-12-10 15:59:37 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261210_0000295"
+    },
     {
       "externalId": "emsc_20261210_0000071",
       "magnitude": 3.2,
@@ -101,30 +125,6 @@
       "occurredAtUtc": "2026-12-07T13:10:20.615Z",
       "occurredAtGuatemala": "2026-12-07 07:10:20 CST",
       "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261207_0000206"
-    },
-    {
-      "externalId": "us6000ug75",
-      "magnitude": 5,
-      "place": "6 km WNW of Santa Ana Huista, Guatemala",
-      "region": "HUEHUETENANGO",
-      "depthKm": 222.6,
-      "latitude": 15.697,
-      "longitude": -91.8821,
-      "occurredAtUtc": "2026-12-07T01:08:45.021Z",
-      "occurredAtGuatemala": "2026-12-06 19:08:45 CST",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75"
-    },
-    {
-      "externalId": "emsc_20261206_0000280",
-      "magnitude": 3.6,
-      "place": "Offshore Guatemala",
-      "region": "SUCHITEPEQUEZ",
-      "depthKm": 41,
-      "latitude": 13.824,
-      "longitude": -91.45,
-      "occurredAtUtc": "2026-12-06T21:58:13.000Z",
-      "occurredAtGuatemala": "2026-12-06 15:58:13 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261206_0000280"
     }
   ]
 }
