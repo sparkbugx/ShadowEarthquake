@@ -1,11 +1,59 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-13T08:06:55.151Z",
-  "lastScanFormattedCST": "2026-12-13 02:06:55 CST",
+  "lastScanTimestampUtc": "2026-12-13T23:44:08.461Z",
+  "lastScanFormattedCST": "2026-12-13 17:44:08 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
+    {
+      "externalId": "emsc_20261213_0000263",
+      "magnitude": 3.3,
+      "place": "Guatemala",
+      "region": "RETALHULEU",
+      "depthKm": 50,
+      "latitude": 14.402,
+      "longitude": -91.798,
+      "occurredAtUtc": "2026-12-13T23:28:09.000Z",
+      "occurredAtGuatemala": "2026-12-13 17:28:09 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261213_0000263"
+    },
+    {
+      "externalId": "emsc_20261213_0000248",
+      "magnitude": 4.2,
+      "place": "El Salvador",
+      "region": "EL SALVADOR",
+      "depthKm": 45,
+      "latitude": 13.9466,
+      "longitude": -89.6124,
+      "occurredAtUtc": "2026-12-13T22:11:30.000Z",
+      "occurredAtGuatemala": "2026-12-13 16:11:30 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261213_0000248"
+    },
+    {
+      "externalId": "emsc_20261213_0000229",
+      "magnitude": 3.3,
+      "place": "Offshore El Salvador",
+      "region": "EL SALVADOR",
+      "depthKm": 19,
+      "latitude": 13.271,
+      "longitude": -90.303,
+      "occurredAtUtc": "2026-12-13T20:54:11.000Z",
+      "occurredAtGuatemala": "2026-12-13 14:54:11 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261213_0000229"
+    },
+    {
+      "externalId": "emsc_20261213_0000099",
+      "magnitude": 3.9,
+      "place": "El Salvador",
+      "region": "EL SALVADOR",
+      "depthKm": 1,
+      "latitude": 13.5977,
+      "longitude": -88.5847,
+      "occurredAtUtc": "2026-12-13T07:57:00.000Z",
+      "occurredAtGuatemala": "2026-12-13 01:57:00 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261213_0000099"
+    },
     {
       "externalId": "emsc_20261213_0000031",
       "magnitude": 3,
@@ -77,54 +125,6 @@
       "occurredAtUtc": "2026-12-12T04:04:53.000Z",
       "occurredAtGuatemala": "2026-12-11 22:04:53 CST",
       "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261212_0000059"
-    },
-    {
-      "externalId": "emsc_20261211_0000240",
-      "magnitude": 2.9,
-      "place": "Chiapas, Mexico",
-      "region": "MEXICO",
-      "depthKm": 77,
-      "latitude": 14.756,
-      "longitude": -92.174,
-      "occurredAtUtc": "2026-12-11T03:21:28.000Z",
-      "occurredAtGuatemala": "2026-12-10 21:21:28 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261211_0000240"
-    },
-    {
-      "externalId": "emsc_20261211_0000028",
-      "magnitude": 3.4,
-      "place": "Offshore Guatemala",
-      "region": "SUCHITEPEQUEZ",
-      "depthKm": 61,
-      "latitude": 13.967,
-      "longitude": -91.449,
-      "occurredAtUtc": "2026-12-11T02:33:27.000Z",
-      "occurredAtGuatemala": "2026-12-10 20:33:27 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261211_0000028"
-    },
-    {
-      "externalId": "emsc_20261210_0000295",
-      "magnitude": 3.5,
-      "place": "Guatemala",
-      "region": "SUCHITEPEQUEZ",
-      "depthKm": 56,
-      "latitude": 14.076,
-      "longitude": -91.436,
-      "occurredAtUtc": "2026-12-10T21:59:37.000Z",
-      "occurredAtGuatemala": "2026-12-10 15:59:37 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261210_0000295"
-    },
-    {
-      "externalId": "emsc_20261210_0000071",
-      "magnitude": 3.2,
-      "place": "Offshore El Salvador",
-      "region": "EL SALVADOR",
-      "depthKm": 10,
-      "latitude": 13.164,
-      "longitude": -90.318,
-      "occurredAtUtc": "2026-12-10T06:08:58.000Z",
-      "occurredAtGuatemala": "2026-12-10 00:08:58 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261210_0000071"
     }
   ]
 }
