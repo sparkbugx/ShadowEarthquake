@@ -1,11 +1,23 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-16T22:36:49.245Z",
-  "lastScanFormattedCST": "2026-12-16 16:36:49 CST",
+  "lastScanTimestampUtc": "2026-12-17T02:48:19.672Z",
+  "lastScanFormattedCST": "2026-12-16 20:48:19 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
+    {
+      "externalId": "emsc_20261216_0000334",
+      "magnitude": 3.6,
+      "place": "Chiapas, Mexico",
+      "region": "MEXICO",
+      "depthKm": 192.3,
+      "latitude": 15.63,
+      "longitude": -92.236,
+      "occurredAtUtc": "2026-12-16T19:58:50.000Z",
+      "occurredAtGuatemala": "2026-12-16 13:58:50 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261216_0000334"
+    },
     {
       "externalId": "emsc_20261216_0000194",
       "magnitude": 3.5,
@@ -113,18 +125,6 @@
       "occurredAtUtc": "2026-12-14T10:29:36.000Z",
       "occurredAtGuatemala": "2026-12-14 04:29:36 CST",
       "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261214_0000216"
-    },
-    {
-      "externalId": "emsc_20261213_0000263",
-      "magnitude": 3.3,
-      "place": "Guatemala",
-      "region": "RETALHULEU",
-      "depthKm": 50,
-      "latitude": 14.402,
-      "longitude": -91.798,
-      "occurredAtUtc": "2026-12-13T23:28:09.000Z",
-      "occurredAtGuatemala": "2026-12-13 17:28:09 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261213_0000263"
     }
   ]
 }
