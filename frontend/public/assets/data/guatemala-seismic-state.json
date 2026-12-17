@@ -1,11 +1,23 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-17T19:59:24.564Z",
-  "lastScanFormattedCST": "2026-12-17 13:59:24 CST",
+  "lastScanTimestampUtc": "2026-12-17T23:30:45.050Z",
+  "lastScanFormattedCST": "2026-12-17 17:30:45 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
+    {
+      "externalId": "emsc_20261217_0000323",
+      "magnitude": 3.7,
+      "place": "Guatemala",
+      "region": "SANTA ROSA",
+      "depthKm": 185,
+      "latitude": 14.37,
+      "longitude": -90.528,
+      "occurredAtUtc": "2026-12-17T20:49:20.000Z",
+      "occurredAtGuatemala": "2026-12-17 14:49:20 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261217_0000323"
+    },
     {
       "externalId": "emsc_20261216_0000334",
       "magnitude": 3.6,
@@ -113,18 +125,6 @@
       "occurredAtUtc": "2026-12-14T12:36:06.000Z",
       "occurredAtGuatemala": "2026-12-14 06:36:06 CST",
       "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261214_0000127"
-    },
-    {
-      "externalId": "emsc_20261214_0000216",
-      "magnitude": 3.5,
-      "place": "Offshore Guatemala",
-      "region": "SUCHITEPEQUEZ",
-      "depthKm": 13,
-      "latitude": 13.186,
-      "longitude": -91.605,
-      "occurredAtUtc": "2026-12-14T10:29:36.000Z",
-      "occurredAtGuatemala": "2026-12-14 04:29:36 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261214_0000216"
     }
   ]
 }
