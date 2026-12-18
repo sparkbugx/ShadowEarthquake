@@ -1,11 +1,23 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-18T08:48:54.006Z",
-  "lastScanFormattedCST": "2026-12-18 02:48:54 CST",
+  "lastScanTimestampUtc": "2026-12-18T15:26:19.276Z",
+  "lastScanFormattedCST": "2026-12-18 09:26:19 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
+    {
+      "externalId": "us7000u724",
+      "magnitude": 4.3,
+      "place": "32 km SSE of La Libertad, El Salvador",
+      "region": "EL SALVADOR",
+      "depthKm": 66.5,
+      "latitude": 13.2001,
+      "longitude": -89.2556,
+      "occurredAtUtc": "2026-12-18T12:23:23.335Z",
+      "occurredAtGuatemala": "2026-12-18 06:23:23 CST",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u724"
+    },
     {
       "externalId": "emsc_20261217_0000323",
       "magnitude": 3.7,
@@ -113,18 +125,6 @@
       "occurredAtUtc": "2026-12-14T15:36:56.000Z",
       "occurredAtGuatemala": "2026-12-14 09:36:56 CST",
       "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261214_0000215"
-    },
-    {
-      "externalId": "emsc_20261214_0000127",
-      "magnitude": 3.7,
-      "place": "Offshore El Salvador",
-      "region": "EL SALVADOR",
-      "depthKm": 20,
-      "latitude": 13.149,
-      "longitude": -89.736,
-      "occurredAtUtc": "2026-12-14T12:36:06.000Z",
-      "occurredAtGuatemala": "2026-12-14 06:36:06 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261214_0000127"
     }
   ]
 }
