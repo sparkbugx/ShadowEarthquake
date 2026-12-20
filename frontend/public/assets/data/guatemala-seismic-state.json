@@ -1,11 +1,23 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-19T21:44:07.242Z",
-  "lastScanFormattedCST": "2026-12-19 15:44:07 CST",
+  "lastScanTimestampUtc": "2026-12-20T00:06:36.743Z",
+  "lastScanFormattedCST": "2026-12-19 18:06:36 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
+    {
+      "externalId": "emsc_20261219_0000304",
+      "magnitude": 3.2,
+      "place": "Offshore Guatemala",
+      "region": "ESCUINTLA",
+      "depthKm": 7,
+      "latitude": 13.601,
+      "longitude": -90.908,
+      "occurredAtUtc": "2026-12-19T22:34:06.000Z",
+      "occurredAtGuatemala": "2026-12-19 16:34:06 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261219_0000304"
+    },
     {
       "externalId": "emsc_20261219_0000089",
       "magnitude": 3.7,
@@ -113,18 +125,6 @@
       "occurredAtUtc": "2026-12-16T06:50:03.000Z",
       "occurredAtGuatemala": "2026-12-16 00:50:03 CST",
       "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261216_0000073"
-    },
-    {
-      "externalId": "emsc_20261216_0000068",
-      "magnitude": 3.2,
-      "place": "Offshore Guatemala",
-      "region": "ESCUINTLA",
-      "depthKm": 29,
-      "latitude": 13.854,
-      "longitude": -91.277,
-      "occurredAtUtc": "2026-12-16T06:18:47.000Z",
-      "occurredAtGuatemala": "2026-12-16 00:18:47 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261216_0000068"
     }
   ]
 }
