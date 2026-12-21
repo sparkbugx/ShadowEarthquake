@@ -1,11 +1,23 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-21T01:37:50.993Z",
-  "lastScanFormattedCST": "2026-12-20 19:37:50 CST",
+  "lastScanTimestampUtc": "2026-12-21T07:53:43.150Z",
+  "lastScanFormattedCST": "2026-12-21 01:53:43 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
+    {
+      "externalId": "emsc_20261221_0000112",
+      "magnitude": 3,
+      "place": "Guatemala",
+      "region": "SANTA ROSA",
+      "depthKm": 5,
+      "latitude": 14.377,
+      "longitude": -90.114,
+      "occurredAtUtc": "2026-12-21T06:47:46.000Z",
+      "occurredAtGuatemala": "2026-12-21 00:47:46 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261221_0000112"
+    },
     {
       "externalId": "emsc_20261220_0000448",
       "magnitude": 3.3,
@@ -113,18 +125,6 @@
       "occurredAtUtc": "2026-12-16T19:58:50.000Z",
       "occurredAtGuatemala": "2026-12-16 13:58:50 CST",
       "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261216_0000334"
-    },
-    {
-      "externalId": "emsc_20261216_0000194",
-      "magnitude": 3.5,
-      "place": "Offshore El Salvador",
-      "region": "EL SALVADOR",
-      "depthKm": 40,
-      "latitude": 12.867,
-      "longitude": -89.021,
-      "occurredAtUtc": "2026-12-16T15:25:50.000Z",
-      "occurredAtGuatemala": "2026-12-16 09:25:50 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261216_0000194"
     }
   ]
 }
