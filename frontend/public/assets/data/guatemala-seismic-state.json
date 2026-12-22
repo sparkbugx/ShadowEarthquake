@@ -1,11 +1,23 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-22T11:55:09.700Z",
-  "lastScanFormattedCST": "2026-12-22 05:55:09 CST",
+  "lastScanTimestampUtc": "2026-12-22T18:46:14.103Z",
+  "lastScanFormattedCST": "2026-12-22 12:46:14 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
+    {
+      "externalId": "emsc_20261222_0000280",
+      "magnitude": 3.3,
+      "place": "Guatemala",
+      "region": "JUTIAPA",
+      "depthKm": 5,
+      "latitude": 14.104,
+      "longitude": -89.868,
+      "occurredAtUtc": "2026-12-22T16:14:31.000Z",
+      "occurredAtGuatemala": "2026-12-22 10:14:31 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261222_0000280"
+    },
     {
       "externalId": "emsc_20261222_0000139",
       "magnitude": 4.1,
@@ -113,18 +125,6 @@
       "occurredAtUtc": "2026-12-19T04:12:31.922Z",
       "occurredAtGuatemala": "2026-12-18 22:12:31 CST",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b"
-    },
-    {
-      "externalId": "us7000u724",
-      "magnitude": 4.3,
-      "place": "32 km SSE of La Libertad, El Salvador",
-      "region": "EL SALVADOR",
-      "depthKm": 66.5,
-      "latitude": 13.2001,
-      "longitude": -89.2556,
-      "occurredAtUtc": "2026-12-18T12:23:23.335Z",
-      "occurredAtGuatemala": "2026-12-18 06:23:23 CST",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u724"
     }
   ]
 }
