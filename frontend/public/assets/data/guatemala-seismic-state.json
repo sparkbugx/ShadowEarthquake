@@ -1,11 +1,23 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-22T04:23:13.100Z",
-  "lastScanFormattedCST": "2026-12-21 22:23:13 CST",
+  "lastScanTimestampUtc": "2026-12-22T11:55:09.700Z",
+  "lastScanFormattedCST": "2026-12-22 05:55:09 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
+    {
+      "externalId": "emsc_20261222_0000139",
+      "magnitude": 4.1,
+      "place": "Guatemala",
+      "region": "SAN MARCOS",
+      "depthKm": 155.6,
+      "latitude": 15.226,
+      "longitude": -92.158,
+      "occurredAtUtc": "2026-12-22T07:53:55.000Z",
+      "occurredAtGuatemala": "2026-12-22 01:53:55 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261222_0000139"
+    },
     {
       "externalId": "emsc_20261221_0000375",
       "magnitude": 3.6,
@@ -113,18 +125,6 @@
       "occurredAtUtc": "2026-12-18T12:23:23.335Z",
       "occurredAtGuatemala": "2026-12-18 06:23:23 CST",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u724"
-    },
-    {
-      "externalId": "emsc_20261217_0000323",
-      "magnitude": 3.7,
-      "place": "Guatemala",
-      "region": "SANTA ROSA",
-      "depthKm": 185,
-      "latitude": 14.37,
-      "longitude": -90.528,
-      "occurredAtUtc": "2026-12-17T20:49:20.000Z",
-      "occurredAtGuatemala": "2026-12-17 14:49:20 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261217_0000323"
     }
   ]
 }
