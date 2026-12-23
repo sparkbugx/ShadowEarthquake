@@ -1,11 +1,23 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-23T17:44:16.061Z",
-  "lastScanFormattedCST": "2026-12-23 11:44:16 CST",
+  "lastScanTimestampUtc": "2026-12-23T22:16:49.995Z",
+  "lastScanFormattedCST": "2026-12-23 16:16:49 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
+    {
+      "externalId": "emsc_20261223_0000331",
+      "magnitude": 3.7,
+      "place": "Guatemala",
+      "region": "IZABAL",
+      "depthKm": 3,
+      "latitude": 15.824,
+      "longitude": -89.136,
+      "occurredAtUtc": "2026-12-23T19:40:44.000Z",
+      "occurredAtGuatemala": "2026-12-23 13:40:44 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261223_0000331"
+    },
     {
       "externalId": "emsc_20261222_0000280",
       "magnitude": 3.3,
@@ -113,18 +125,6 @@
       "occurredAtUtc": "2026-12-19T04:56:46.701Z",
       "occurredAtGuatemala": "2026-12-18 22:56:46 CST",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e"
-    },
-    {
-      "externalId": "us7000u78b",
-      "magnitude": 5.3,
-      "place": "45 km SSE of Champerico, Guatemala",
-      "region": "RETALHULEU",
-      "depthKm": 35,
-      "latitude": 13.8943,
-      "longitude": -91.8242,
-      "occurredAtUtc": "2026-12-19T04:12:31.922Z",
-      "occurredAtGuatemala": "2026-12-18 22:12:31 CST",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b"
     }
   ]
 }
