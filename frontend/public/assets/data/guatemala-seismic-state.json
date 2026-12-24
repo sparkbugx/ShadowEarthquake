@@ -1,11 +1,35 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-24T09:29:23.248Z",
-  "lastScanFormattedCST": "2026-12-24 03:29:23 CST",
+  "lastScanTimestampUtc": "2026-12-24T16:47:13.170Z",
+  "lastScanFormattedCST": "2026-12-24 10:47:13 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
+    {
+      "externalId": "emsc_20261224_0000232",
+      "magnitude": 3.4,
+      "place": "Offshore Guatemala",
+      "region": "ESCUINTLA",
+      "depthKm": 28,
+      "latitude": 13.54,
+      "longitude": -90.754,
+      "occurredAtUtc": "2026-12-24T16:15:39.000Z",
+      "occurredAtGuatemala": "2026-12-24 10:15:39 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261224_0000232"
+    },
+    {
+      "externalId": "emsc_20261224_0000211",
+      "magnitude": 4,
+      "place": "Offshore Guatemala",
+      "region": "RETALHULEU",
+      "depthKm": 36,
+      "latitude": 14.044,
+      "longitude": -92.187,
+      "occurredAtUtc": "2026-12-24T14:50:40.000Z",
+      "occurredAtGuatemala": "2026-12-24 08:50:40 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261224_0000211"
+    },
     {
       "externalId": "emsc_20261224_0000017",
       "magnitude": 3,
@@ -101,30 +125,6 @@
       "occurredAtUtc": "2026-12-19T22:34:06.000Z",
       "occurredAtGuatemala": "2026-12-19 16:34:06 CST",
       "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261219_0000304"
-    },
-    {
-      "externalId": "emsc_20261219_0000089",
-      "magnitude": 3.7,
-      "place": "Offshore Guatemala",
-      "region": "RETALHULEU",
-      "depthKm": 36,
-      "latitude": 13.862,
-      "longitude": -92.002,
-      "occurredAtUtc": "2026-12-19T07:39:28.000Z",
-      "occurredAtGuatemala": "2026-12-19 01:39:28 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261219_0000089"
-    },
-    {
-      "externalId": "us7000u78h",
-      "magnitude": 4.5,
-      "place": "44 km SSE of Champerico, Guatemala",
-      "region": "RETALHULEU",
-      "depthKm": 35,
-      "latitude": 13.9482,
-      "longitude": -91.7017,
-      "occurredAtUtc": "2026-12-19T05:42:53.637Z",
-      "occurredAtGuatemala": "2026-12-18 23:42:53 CST",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78h"
     }
   ]
 }
