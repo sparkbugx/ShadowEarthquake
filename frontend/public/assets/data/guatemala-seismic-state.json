@@ -1,11 +1,23 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-25T08:15:25.128Z",
-  "lastScanFormattedCST": "2026-12-25 02:15:25 CST",
+  "lastScanTimestampUtc": "2026-12-25T15:49:02.431Z",
+  "lastScanFormattedCST": "2026-12-25 09:49:02 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
+    {
+      "externalId": "emsc_20261225_0000188",
+      "magnitude": 3.6,
+      "place": "Offshore Guatemala",
+      "region": "RETALHULEU",
+      "depthKm": 73.3,
+      "latitude": 14.473,
+      "longitude": -92.22,
+      "occurredAtUtc": "2026-12-25T09:17:46.000Z",
+      "occurredAtGuatemala": "2026-12-25 03:17:46 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261225_0000188"
+    },
     {
       "externalId": "emsc_20261225_0000092",
       "magnitude": 3.1,
@@ -113,18 +125,6 @@
       "occurredAtUtc": "2026-12-22T16:14:31.000Z",
       "occurredAtGuatemala": "2026-12-22 10:14:31 CST",
       "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261222_0000280"
-    },
-    {
-      "externalId": "emsc_20261222_0000139",
-      "magnitude": 4.1,
-      "place": "Guatemala",
-      "region": "SAN MARCOS",
-      "depthKm": 155.6,
-      "latitude": 15.226,
-      "longitude": -92.158,
-      "occurredAtUtc": "2026-12-22T07:53:55.000Z",
-      "occurredAtGuatemala": "2026-12-22 01:53:55 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261222_0000139"
     }
   ]
 }
