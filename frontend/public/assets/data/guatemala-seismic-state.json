@@ -1,11 +1,23 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-25T20:57:17.683Z",
-  "lastScanFormattedCST": "2026-12-25 14:57:17 CST",
+  "lastScanTimestampUtc": "2026-12-26T00:58:51.626Z",
+  "lastScanFormattedCST": "2026-12-25 18:58:51 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
+    {
+      "externalId": "emsc_20261225_0000325",
+      "magnitude": 4,
+      "place": "Guatemala",
+      "region": "SUCHITEPEQUEZ",
+      "depthKm": 28,
+      "latitude": 14.053,
+      "longitude": -91.552,
+      "occurredAtUtc": "2026-12-25T18:16:33.000Z",
+      "occurredAtGuatemala": "2026-12-25 12:16:33 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261225_0000325"
+    },
     {
       "externalId": "emsc_20261225_0000188",
       "magnitude": 3.6,
@@ -113,18 +125,6 @@
       "occurredAtUtc": "2026-12-23T19:40:44.000Z",
       "occurredAtGuatemala": "2026-12-23 13:40:44 CST",
       "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261223_0000331"
-    },
-    {
-      "externalId": "emsc_20261222_0000280",
-      "magnitude": 3.3,
-      "place": "Guatemala",
-      "region": "JUTIAPA",
-      "depthKm": 5,
-      "latitude": 14.104,
-      "longitude": -89.868,
-      "occurredAtUtc": "2026-12-22T16:14:31.000Z",
-      "occurredAtGuatemala": "2026-12-22 10:14:31 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261222_0000280"
     }
   ]
 }
