@@ -1,8 +1,8 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-26T14:08:46.744Z",
-  "lastScanFormattedCST": "2026-12-26 08:08:46 CST",
+  "lastScanTimestampUtc": "2026-12-26T18:50:19.349Z",
+  "lastScanFormattedCST": "2026-12-26 12:50:19 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
