@@ -1,11 +1,23 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-26T07:08:18.416Z",
-  "lastScanFormattedCST": "2026-12-26 01:08:18 CST",
+  "lastScanTimestampUtc": "2026-12-26T14:08:46.744Z",
+  "lastScanFormattedCST": "2026-12-26 08:08:46 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
+    {
+      "externalId": "emsc_20261226_0000086",
+      "magnitude": 3.8,
+      "place": "Offshore El Salvador",
+      "region": "EL SALVADOR",
+      "depthKm": 59.5,
+      "latitude": 13.0132,
+      "longitude": -89.0247,
+      "occurredAtUtc": "2026-12-26T07:16:00.000Z",
+      "occurredAtGuatemala": "2026-12-26 01:16:00 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261226_0000086"
+    },
     {
       "externalId": "emsc_20261225_0000325",
       "magnitude": 4,
@@ -113,18 +125,6 @@
       "occurredAtUtc": "2026-12-24T00:49:58.000Z",
       "occurredAtGuatemala": "2026-12-23 18:49:58 CST",
       "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261224_0000017"
-    },
-    {
-      "externalId": "emsc_20261223_0000331",
-      "magnitude": 3.7,
-      "place": "Guatemala",
-      "region": "IZABAL",
-      "depthKm": 3,
-      "latitude": 15.824,
-      "longitude": -89.136,
-      "occurredAtUtc": "2026-12-23T19:40:44.000Z",
-      "occurredAtGuatemala": "2026-12-23 13:40:44 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261223_0000331"
     }
   ]
 }
