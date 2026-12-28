@@ -1,11 +1,47 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-28T11:08:02.462Z",
-  "lastScanFormattedCST": "2026-12-28 05:08:02 CST",
+  "lastScanTimestampUtc": "2026-12-28T21:28:45.460Z",
+  "lastScanFormattedCST": "2026-12-28 15:28:45 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
+    {
+      "externalId": "us7000u928",
+      "magnitude": 5.3,
+      "place": "86 km SSW of Acajutla, El Salvador",
+      "region": "EL SALVADOR",
+      "depthKm": 26.2,
+      "latitude": 12.8949,
+      "longitude": -90.1782,
+      "occurredAtUtc": "2026-12-28T19:48:14.766Z",
+      "occurredAtGuatemala": "2026-12-28 13:48:14 CST",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928"
+    },
+    {
+      "externalId": "emsc_20261228_0000290",
+      "magnitude": 3.5,
+      "place": "Guatemala",
+      "region": "SUCHITEPEQUEZ",
+      "depthKm": 35,
+      "latitude": 14.022,
+      "longitude": -91.47,
+      "occurredAtUtc": "2026-12-28T19:42:15.000Z",
+      "occurredAtGuatemala": "2026-12-28 13:42:15 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261228_0000290"
+    },
+    {
+      "externalId": "emsc_20261228_0000231",
+      "magnitude": 4.1,
+      "place": "Offshore Guatemala",
+      "region": "RETALHULEU",
+      "depthKm": 9.2,
+      "latitude": 14.032,
+      "longitude": -92.262,
+      "occurredAtUtc": "2026-12-28T15:25:41.000Z",
+      "occurredAtGuatemala": "2026-12-28 09:25:41 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261228_0000231"
+    },
     {
       "externalId": "emsc_20261228_0000146",
       "magnitude": 3,
@@ -89,42 +125,6 @@
       "occurredAtUtc": "2026-12-27T07:24:37.000Z",
       "occurredAtGuatemala": "2026-12-27 01:24:37 CST",
       "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261227_0000104"
-    },
-    {
-      "externalId": "emsc_20261227_0000030",
-      "magnitude": 3.6,
-      "place": "Guatemala",
-      "region": "SUCHITEPEQUEZ",
-      "depthKm": 85,
-      "latitude": 14.425,
-      "longitude": -91.589,
-      "occurredAtUtc": "2026-12-27T02:41:45.000Z",
-      "occurredAtGuatemala": "2026-12-26 20:41:45 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261227_0000030"
-    },
-    {
-      "externalId": "emsc_20261226_0000086",
-      "magnitude": 3.8,
-      "place": "Offshore El Salvador",
-      "region": "EL SALVADOR",
-      "depthKm": 59.5,
-      "latitude": 13.0132,
-      "longitude": -89.0247,
-      "occurredAtUtc": "2026-12-26T07:16:00.000Z",
-      "occurredAtGuatemala": "2026-12-26 01:16:00 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261226_0000086"
-    },
-    {
-      "externalId": "emsc_20261225_0000325",
-      "magnitude": 4,
-      "place": "Guatemala",
-      "region": "SUCHITEPEQUEZ",
-      "depthKm": 28,
-      "latitude": 14.053,
-      "longitude": -91.552,
-      "occurredAtUtc": "2026-12-25T18:16:33.000Z",
-      "occurredAtGuatemala": "2026-12-25 12:16:33 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261225_0000325"
     }
   ]
 }
