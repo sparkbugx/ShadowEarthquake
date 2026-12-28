@@ -1,11 +1,23 @@
 {
   "projectName": "ShadowEarthquake",
   "country": "Guatemala",
-  "lastScanTimestampUtc": "2026-12-27T23:19:35.834Z",
-  "lastScanFormattedCST": "2026-12-27 17:19:35 CST",
+  "lastScanTimestampUtc": "2026-12-28T02:58:26.872Z",
+  "lastScanFormattedCST": "2026-12-27 20:58:26 CST",
   "earthquakeInLast15Minutes": false,
   "statusMessage": "No earthquake registered in the last 15 minutes",
   "recentEarthquakes": [
+    {
+      "externalId": "emsc_20261227_0000353",
+      "magnitude": 3.7,
+      "place": "Chiapas, Mexico",
+      "region": "MEXICO",
+      "depthKm": 146.1,
+      "latitude": 16.07,
+      "longitude": -92.026,
+      "occurredAtUtc": "2026-12-27T22:45:30.000Z",
+      "occurredAtGuatemala": "2026-12-27 16:45:30 CST",
+      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261227_0000353"
+    },
     {
       "externalId": "emsc_20261227_0000275",
       "magnitude": 3.7,
@@ -113,18 +125,6 @@
       "occurredAtUtc": "2026-12-25T09:17:46.000Z",
       "occurredAtGuatemala": "2026-12-25 03:17:46 CST",
       "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261225_0000188"
-    },
-    {
-      "externalId": "emsc_20261225_0000092",
-      "magnitude": 3.1,
-      "place": "Guatemala",
-      "region": "SACATEPEQUEZ",
-      "depthKm": 172,
-      "latitude": 14.45,
-      "longitude": -90.724,
-      "occurredAtUtc": "2026-12-25T07:17:51.000Z",
-      "occurredAtGuatemala": "2026-12-25 01:17:51 CST",
-      "sourceUrl": "https://www.seismicportal.eu/eventdetails.html?unid=20261225_0000092"
     }
   ]
 }
